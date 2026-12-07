@@ -1,54 +1,83 @@
 <!doctype html>
 <html lang="ja">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>Ear Guard</title>
-    <meta name="description" content="クラブやライブの音量を測り、耳への負担を知らせる iPhone アプリ。An iPhone app that measures the sound level at clubs and gigs and tells you when your ears need a break." />
-    <link rel="icon" href="icon.png" />
+    <meta content="クラブやライブの音量を測り、耳への負担を知らせる iPhone アプリ。An iPhone app that measures the sound level at clubs and gigs and tells you when your ears need a break." name="description"/>
+    <link href="icon.png" rel="icon"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="dads/dads-tokens.css" />
+    <link rel="stylesheet" href="dads/dads-global.css" />
+    <link rel="stylesheet" href="dads/heading.css" />
+    <link rel="stylesheet" href="dads/list.css" />
+    <link rel="stylesheet" href="dads/page.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <p class="app-name"><img src="icon.png" alt="" />Ear Guard</p>
-      <h1>クラブやライブの音量から、耳を守る</h1>
-      <p class="lang"><a href="#en">English</a></p>
+    <header class="x-header">
+      <div class="x-container x-header__inner">
+        <a class="x-header__name" href="./"><img class="x-header__icon" src="icon.png" alt="" />Ear Guard</a>
+        <nav aria-label="ページ">
+          <ul class="x-header__nav">
+          <li><a href="support.html">サポート</a></li>
+          <li><a href="privacy.html">プライバシーポリシー</a></li>
+          <li lang="en"><a href="#en">English</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
     <main>
-      <section>
-        <div class="meter" aria-hidden="true">
-          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
-          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
-          <span></span><span></span><span></span><span></span><span></span><span></span>
+      <section class="x-section" data-bg="key">
+        <div class="x-container x-hero">
+          <img class="x-hero__icon" src="icon.png" alt="" />
+          <div class="x-stack" data-gap="16">
+            <h1 class="x-hero__title">クラブやライブの音量から、<wbr />耳を守る</h1>
+            <p class="x-hero__lead x-prose">Ear Guard は、クラブやライブで周りの音量を測り、耳への負担を知らせる iPhone アプリです。Apple Watch がなくても、iPhone だけで使えます。</p>
+          </div>
         </div>
-        <p>Ear Guard は、クラブやライブで周りの音量を測り、耳への負担を知らせる iPhone アプリです。Apple Watch がなくても、iPhone だけで使えます。</p>
-        <ul>
-          <li>いまの音量を「安全・注意・危険」で表示</li>
-          <li>危険な音量が続くと、振動と通知でお知らせ。休憩のきっかけに</li>
-          <li>直近24時間の「耳の負担」を、1日の上限に対する%で表示（NIOSH 基準）</li>
-          <li>ロック画面とダイナミックアイランドに、いまの音量</li>
-          <li>計測ごとの履歴と音量の推移</li>
-        </ul>
-        <p>音声は録音・保存・送信しません。医療機器ではありません。表示は目安としてお使いください。</p>
-        <p><a href="support.html">サポート</a> ・ <a href="privacy.html">プライバシーポリシー</a></p>
       </section>
 
-      <section id="en" lang="en">
-        <h2>Protect your ears at clubs and gigs</h2>
-        <p>Ear Guard measures the sound level around you at clubs and gigs and tells you when your ears need a break. It works with just your iPhone, no Apple Watch needed.</p>
-        <ul>
-          <li>Shows the current level as Safe, Caution or Danger</li>
-          <li>Vibrates and notifies you when it stays dangerously loud, as a cue to take a break</li>
-          <li>Shows your ear load over the last 24 hours as a percentage of the daily limit (NIOSH standard)</li>
-          <li>The current level on the Lock Screen and in the Dynamic Island</li>
-          <li>History of each session with the level over time</li>
-        </ul>
-        <p>No audio is recorded, stored or sent. Ear Guard is not a medical device; use the readings as a guide.</p>
-        <p><a href="support.html#en">Support</a> · <a href="privacy.html#en">Privacy Policy</a></p>
+      <section class="x-section">
+        <div class="x-container x-stack" data-gap="40">
+          <ul class="x-features x-grid">
+            <li class="x-panel x-col-4">いまの音量を「安全・注意・危険」で表示</li>
+            <li class="x-panel x-col-4">危険な音量が続くと、振動と通知でお知らせ。休憩のきっかけに</li>
+            <li class="x-panel x-col-4">直近24時間の「耳の負担」を、1日の上限に対する%で表示（NIOSH 基準）</li>
+            <li class="x-panel x-col-4">ロック画面とダイナミックアイランドに、いまの音量</li>
+            <li class="x-panel x-col-4">計測ごとの履歴と音量の推移</li>
+          </ul>
+
+          <p class="x-note">音声は録音・保存・送信しません。医療機器ではありません。表示は目安としてお使いください。</p>
+        </div>
+      </section>
+
+      <section class="x-section" data-bg="gray" id="en" lang="en">
+        <div class="x-container x-stack" data-gap="40">
+          <div class="dads-heading" data-size="28" data-chip><h2 class="dads-heading__heading">Protect your ears at clubs and gigs</h2></div>
+
+          <p class="x-hero__lead x-prose">Ear Guard measures the sound level around you at clubs and gigs and tells you when your ears need a break. It works with just your iPhone, no Apple Watch needed.</p>
+
+          <ul class="x-features x-grid">
+            <li class="x-panel x-col-4">Shows the current level as Safe, Caution or Danger</li>
+            <li class="x-panel x-col-4">Vibrates and notifies you when it stays dangerously loud, as a cue to take a break</li>
+            <li class="x-panel x-col-4">Shows your ear load over the last 24 hours as a percentage of the daily limit (NIOSH standard)</li>
+            <li class="x-panel x-col-4">The current level on the Lock Screen and in the Dynamic Island</li>
+            <li class="x-panel x-col-4">History of each session with the level over time</li>
+          </ul>
+
+          <p class="x-note">No audio is recorded, stored or sent. Ear Guard is not a medical device; use the readings as a guide.</p>
+
+          <p class="x-cluster"><a href="support.html#en">Support</a> · <a href="privacy.html#en">Privacy Policy</a></p>
+        </div>
       </section>
     </main>
-    <footer>
-      <p>© YamaC</p>
+    <footer class="x-footer">
+      <div class="x-container x-stack" data-gap="8">
+        <p>© YamaC</p>
+      </div>
     </footer>
   </body>
 </html>

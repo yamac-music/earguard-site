@@ -1,106 +1,138 @@
 <!doctype html>
 <html lang="ja">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>サポート / Support | Ear Guard</title>
-    <link rel="icon" href="icon.png" />
+    <link href="icon.png" rel="icon"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="dads/dads-tokens.css" />
+    <link rel="stylesheet" href="dads/dads-global.css" />
+    <link rel="stylesheet" href="dads/heading.css" />
+    <link rel="stylesheet" href="dads/list.css" />
+    <link rel="stylesheet" href="dads/page.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <p class="app-name"><a href="./"><img src="icon.png" alt="" />Ear Guard</a></p>
-      <h1>サポート</h1>
-      <p class="lang"><a href="#en">English</a></p>
+    <header class="x-header">
+      <div class="x-container x-header__inner">
+        <a class="x-header__name" href="./"><img class="x-header__icon" src="icon.png" alt="" />Ear Guard</a>
+        <nav aria-label="ページ">
+          <ul class="x-header__nav">
+          <li><a href="support.html" aria-current="page">サポート</a></li>
+          <li><a href="privacy.html">プライバシーポリシー</a></li>
+          <li lang="en"><a href="#en">English</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
     <main>
-      <section>
-        <h2>Ear Guard について</h2>
-        <p>クラブやライブで周りの音量を測り、耳への負担を知らせる iPhone アプリです。Apple Watch がなくても、iPhone だけで使えます。</p>
-        <dl>
-          <dt>動作環境</dt>
-          <dd>iOS 18 以降の iPhone</dd>
-          <dt>料金</dt>
-          <dd>無料</dd>
-        </dl>
-      </section>
+      <div class="x-container x-prose x-section x-stack" data-gap="64">
+        <div class="dads-heading" data-size="36" data-rule="4"><h1 class="dads-heading__heading">サポート</h1></div>
 
-      <section>
-        <h2>よくある質問</h2>
-        <h3>表示される音量は正確ですか？</h3>
-        <p>
-          iPhone のマイクで測った目安です。機種やケース、ポケットの中かどうかで変わります。騒音計と並べて合わせると近づきます（設定 → マイクを合わせ直す）。
-          iPhone のマイクは 110dB を超えると頭打ちになることがあり、そのときは画面でお知らせします。
-        </p>
-        <h3>「耳の負担」とは何ですか？</h3>
-        <p>
-          アメリカ国立労働安全衛生研究所（NIOSH）の基準で、85dB を8時間聞き続けた量を100%（1日の上限）としています。3dB 上がるごとに、浴びてよい時間は半分になります。
-          直近24時間の計測をすべて合算し、古い分は24時間たつと自然に外れます。アプリの 設定 → 耳の負担の計算方法 で、音量ごとの時間を確かめられます。
-        </p>
-        <h3>通知が届きません</h3>
-        <p>
-          iPhone の 設定 → 通知 → Ear Guard で通知が許可されているか確かめてください。アプリの 設定 → 通知を試す で、5秒後に見本の通知が届きます。
-          危険の通知は、10秒間の平均が危険レベル以上になったときに出します。一瞬の大きな音では鳴りません。
-        </p>
-        <h3>画面を消しても計測は続きますか？</h3>
-        <p>続きます。ロック画面とダイナミックアイランドに、いまの音量が出ます。静かな状態が30分続くと自動で止まります（設定で切れます）。</p>
-        <h3>音声は録音されますか？</h3>
-        <p>されません。マイクの音は端末の中で音量の数値に変えるだけで、録音・保存・送信はしません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
-        <h3>耳が痛い・耳鳴りがします</h3>
-        <p>本アプリは医療機器ではありません。耳鳴りや、耳がこもった感じが続くときは、大きな音から離れ、耳鼻咽喉科を受診してください。</p>
-      </section>
+        <section class="x-stack" data-gap="24">
+          <div class="dads-heading" data-size="28" data-chip><h2 class="dads-heading__heading">Ear Guard について</h2></div>
+          <p>クラブやライブで周りの音量を測り、耳への負担を知らせる iPhone アプリです。Apple Watch がなくても、iPhone だけで使えます。</p>
+          <dl class="x-facts">
+            <div><dt>動作環境</dt><dd>iOS 18 以降の iPhone</dd></div>
+            <div><dt>料金</dt><dd>無料</dd></div>
+          </dl>
+        </section>
 
-      <section id="contact">
-        <h2>お問い合わせ</h2>
-        <p>不具合の報告やご意見は、次の連絡先までお送りください。</p>
-        <p>メール: yamac.music@gmail.com</p>
-        <p>不具合のときは、iPhone の機種・iOS のバージョン・どの画面で何が起きたかを書いていただけると助かります。</p>
-      </section>
+        <section class="x-stack" data-gap="24">
+          <div class="dads-heading" data-size="28" data-chip><h2 class="dads-heading__heading">よくある質問</h2></div>
+          <div class="x-faq">
+            <div>
+              <h3>表示される音量は正確ですか？</h3>
+              <p>iPhone のマイクで測った目安です。機種やケース、ポケットの中かどうかで変わります。騒音計と並べて合わせると近づきます（設定 → マイクを合わせ直す）。iPhone のマイクは 110dB を超えると頭打ちになることがあり、そのときは画面でお知らせします。</p>
+            </div>
+            <div>
+              <h3>「耳の負担」とは何ですか？</h3>
+              <p>アメリカ国立労働安全衛生研究所（NIOSH）の基準で、85dB を8時間聞き続けた量を100%（1日の上限）としています。3dB 上がるごとに、浴びてよい時間は半分になります。直近24時間の計測をすべて合算し、古い分は24時間たつと自然に外れます。アプリの 設定 → 耳の負担の計算方法 で、音量ごとの時間を確かめられます。</p>
+            </div>
+            <div>
+              <h3>通知が届きません</h3>
+              <p>iPhone の 設定 → 通知 → Ear Guard で通知が許可されているか確かめてください。アプリの 設定 → 通知を試す で、5秒後に見本の通知が届きます。危険の通知は、10秒間の平均が危険レベル以上になったときに出します。一瞬の大きな音では鳴りません。</p>
+            </div>
+            <div>
+              <h3>画面を消しても計測は続きますか？</h3>
+              <p>続きます。ロック画面とダイナミックアイランドに、いまの音量が出ます。静かな状態が30分続くと自動で止まります（設定で切れます）。</p>
+            </div>
+            <div>
+              <h3>音声は録音されますか？</h3>
+              <p>されません。マイクの音は端末の中で音量の数値に変えるだけで、録音・保存・送信はしません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+            </div>
+            <div>
+              <h3>耳が痛い・耳鳴りがします</h3>
+              <p>本アプリは医療機器ではありません。耳鳴りや、耳がこもった感じが続くときは、大きな音から離れ、耳鼻咽喉科を受診してください。</p>
+            </div>
+          </div>
+        </section>
 
-      <section id="en" lang="en">
-        <h1>Support</h1>
-        <h2>About Ear Guard</h2>
-        <p>Ear Guard measures the sound level around you at clubs and gigs and tells you when your ears need a break. It works with just your iPhone, no Apple Watch needed.</p>
-        <dl>
-          <dt>Requires</dt>
-          <dd>iPhone with iOS 18 or later</dd>
-          <dt>Price</dt>
-          <dd>Free</dd>
-        </dl>
+        <section class="x-stack" data-gap="24" id="contact">
+          <div class="dads-heading" data-size="28" data-chip><h2 class="dads-heading__heading">お問い合わせ</h2></div>
+          <p>不具合の報告やご意見は、次の連絡先までお送りください。</p>
+          <p class="x-mail">メール: <a href="mailto:yamac.music@gmail.com">yamac.music@gmail.com</a></p>
+          <p>不具合のときは、iPhone の機種・iOS のバージョン・どの画面で何が起きたかを書いていただけると助かります。</p>
+        </section>
+      </div>
 
-        <h2>FAQ</h2>
-        <h3>How accurate are the readings?</h3>
-        <p>
-          They are a guide measured with the iPhone microphone, and vary with the model, the case, and whether the phone is in a pocket.
-          Calibrating against a sound level meter brings them closer (Settings → Recalibrate the mic).
-          The iPhone mic can max out above about 110 dB; the App tells you on screen when that happens.
-        </p>
-        <h3>What is “ear load”?</h3>
-        <p>
-          Based on the US NIOSH standard, 8 hours at 85 dB counts as 100% (the daily limit), and every 3 dB louder halves the safe time.
-          All measuring in the last 24 hours is added up, and each part drops out on its own after 24 hours.
-          See Settings → How ear load is calculated in the App for the time at each level.
-        </p>
-        <h3>I don't get notifications</h3>
-        <p>
-          Check that notifications are allowed in iPhone Settings → Notifications → Ear Guard. In the App, Settings → Test a notification sends a sample in 5 seconds.
-          The danger notification comes when the 10-second average reaches the danger level; a single loud moment does not trigger it.
-        </p>
-        <h3>Does it keep measuring with the screen off?</h3>
-        <p>Yes. The Lock Screen and Dynamic Island show the current level. It stops on its own after 30 quiet minutes (you can turn this off in Settings).</p>
-        <h3>Is audio recorded?</h3>
-        <p>No. The sound is turned into a level reading on your device and is never recorded, stored or sent. See the <a href="privacy.html#en">Privacy Policy</a>.</p>
-        <h3>My ears hurt or ring</h3>
-        <p>Ear Guard is not a medical device. If ringing or a muffled feeling continues, stay away from loud sound and see an ear, nose and throat doctor.</p>
+      <div class="x-container x-prose x-section x-stack" data-gap="64" id="en" lang="en">
+        <div class="dads-heading" data-size="36" data-rule="4"><h1 class="dads-heading__heading">Support</h1></div>
 
-        <h2 id="contact-en">Contact</h2>
-        <p>For bug reports and feedback, please email:</p>
-        <p>Email: yamac.music@gmail.com</p>
-        <p>For bugs, it helps to include your iPhone model, iOS version, and which screen and what happened.</p>
-      </section>
+        <section class="x-stack" data-gap="24">
+          <div class="dads-heading" data-size="28" data-chip><h2 class="dads-heading__heading">About Ear Guard</h2></div>
+          <p>Ear Guard measures the sound level around you at clubs and gigs and tells you when your ears need a break. It works with just your iPhone, no Apple Watch needed.</p>
+          <dl class="x-facts">
+            <div><dt>Requires</dt><dd>iPhone with iOS 18 or later</dd></div>
+            <div><dt>Price</dt><dd>Free</dd></div>
+          </dl>
+        </section>
+
+        <section class="x-stack" data-gap="24">
+          <div class="dads-heading" data-size="28" data-chip><h2 class="dads-heading__heading">FAQ</h2></div>
+          <div class="x-faq">
+            <div>
+              <h3>How accurate are the readings?</h3>
+              <p>They are a guide measured with the iPhone microphone, and vary with the model, the case, and whether the phone is in a pocket. Calibrating against a sound level meter brings them closer (Settings → Recalibrate the mic). The iPhone mic can max out above about 110 dB; the App tells you on screen when that happens.</p>
+            </div>
+            <div>
+              <h3>What is “ear load”?</h3>
+              <p>Based on the US NIOSH standard, 8 hours at 85 dB counts as 100% (the daily limit), and every 3 dB louder halves the safe time. All measuring in the last 24 hours is added up, and each part drops out on its own after 24 hours. See Settings → How ear load is calculated in the App for the time at each level.</p>
+            </div>
+            <div>
+              <h3>I don't get notifications</h3>
+              <p>Check that notifications are allowed in iPhone Settings → Notifications → Ear Guard. In the App, Settings → Test a notification sends a sample in 5 seconds. The danger notification comes when the 10-second average reaches the danger level; a single loud moment does not trigger it.</p>
+            </div>
+            <div>
+              <h3>Does it keep measuring with the screen off?</h3>
+              <p>Yes. The Lock Screen and Dynamic Island show the current level. It stops on its own after 30 quiet minutes (you can turn this off in Settings).</p>
+            </div>
+            <div>
+              <h3>Is audio recorded?</h3>
+              <p>No. The sound is turned into a level reading on your device and is never recorded, stored or sent. See the <a href="privacy.html#en">Privacy Policy</a>.</p>
+            </div>
+            <div>
+              <h3>My ears hurt or ring</h3>
+              <p>Ear Guard is not a medical device. If ringing or a muffled feeling continues, stay away from loud sound and see an ear, nose and throat doctor.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="x-stack" data-gap="24">
+          <div class="dads-heading" data-size="28" data-chip><h2 class="dads-heading__heading" id="contact-en">Contact</h2></div>
+          <p>For bug reports and feedback, please email:</p>
+          <p class="x-mail">Email: <a href="mailto:yamac.music@gmail.com">yamac.music@gmail.com</a></p>
+          <p>For bugs, it helps to include your iPhone model, iOS version, and which screen and what happened.</p>
+        </section>
+      </div>
     </main>
-    <footer>
-      <p>Ear Guard は医療機器ではありません。表示は目安です。Ear Guard is not a medical device; readings are a guide.</p>
+    <footer class="x-footer">
+      <div class="x-container x-stack" data-gap="8">
+        <p>Ear Guard は医療機器ではありません。表示は目安です。Ear Guard is not a medical device; readings are a guide.</p>
+      </div>
     </footer>
   </body>
 </html>
